@@ -1,0 +1,10 @@
+* Synthetic ngspice 47 verification device; not datasheet calibrated.
+* Pins D G S TJ TC. Thermal node voltage is absolute temperature in degC.
+.subckt et_demo_n d g s tj tc
+Mcore d g s tj tc DEMO_N thermal
+.model DEMO_N VDMOS Nchan VTO=3 KP=3 RD=.07 RS=.01 RG=2
++ TCVTH=-.006 MU=-1.5 TNOM=25 TRD1=.006 TRS1=.004
++ CGDMAX=1n CGDMIN=100p A=.3 CGS=1n CJO=500p
++ IS=1n N=1.2 RB=.02 BV=200 IBV=250u TT=200n
++ RTHJC=1 CTHJ=.02 RTHCA=1e12
+.ends et_demo_n

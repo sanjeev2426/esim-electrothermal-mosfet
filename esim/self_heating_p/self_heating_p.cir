@@ -1,0 +1,10 @@
+* self_heating_p (eSim netlist via kicad-cli kicadxml)
+* Sheet Name: /
+cc tc 0 .2
+rc tc ambient 2
+rl supply drain 2
+va ambient 0 25
+vg gate 0 PULSE(0 -10 20m 1u 1u 400m 2)
+vs supply 0 -12
+xm drain gate 0 tj tc et_demo_p
+.end

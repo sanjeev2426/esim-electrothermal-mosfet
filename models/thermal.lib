@@ -1,0 +1,22 @@
+* Thermal building blocks. 1 V = 1 degC, 1 A = 1 W,
+* resistance = K/W, capacitance = J/K. All temperatures absolute degC.
+* Capacitors return to node 0 (thermal energy reference), not changing ambient.
+* These networks are external to the MOSFET. Do not duplicate internal RTHJC.
+.subckt THERMAL_RC hot ambient params: rth=2 cth=0.05
+Rthermal hot ambient {rth}
+Cthermal hot 0 {cth}
+.ends THERMAL_RC
+
+.subckt HEATSINK case ambient params: rinterface=0.24 rsink=2 csink=0.5
+Rinterface case sink {rinterface}
+Rsink sink ambient {rsink}
+Csink sink 0 {csink}
+.ends HEATSINK
+
+* Standalone two-node reference; only use with a separate heat-current input.
+.subckt THERMAL_TWO_NODE junction case ambient params: rjc=0.83 cj=0.02 rca=2 cc=0.5
+Rjc junction case {rjc}
+Cj junction 0 {cj}
+Rca case ambient {rca}
+Cc case 0 {cc}
+.ends THERMAL_TWO_NODE

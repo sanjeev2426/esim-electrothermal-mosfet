@@ -1,0 +1,78 @@
+{
+  "revision": 3,
+  "purpose": "Correct 5 V fit using the existing native VDMOS form",
+  "model_family": "Original equations; original fixed RS and implicit MTRIODE=1 retained",
+  "fitted_parameters": [
+    "VTO",
+    "KP",
+    "THETA",
+    "RD",
+    "LAMBDA",
+    "TCVTH",
+    "MU",
+    "TRD1",
+    "TRD2"
+  ],
+  "lower_bounds": [
+    3.6,
+    3,
+    0,
+    0.02,
+    0,
+    -0.015,
+    -4,
+    0,
+    0
+  ],
+  "upper_bounds": [
+    4.6,
+    20,
+    0.35,
+    0.18,
+    0.015,
+    -0.001,
+    0,
+    0.02,
+    0.0001
+  ],
+  "starts": 3,
+  "seed": 24048,
+  "iterations_per_start": 180,
+  "total_fit_cap_s": 300,
+  "training_map": {
+    "transfer_25": "original role=fit only",
+    "transfer_150": "original role=fit only",
+    "output_7V": "original role=fit only",
+    "rds_normalized": "original role=fit only",
+    "output_5V": "all previously inspected validation points"
+  },
+  "objective": "Equal weight per training curve, using original normalization floors; original one-sided 0.18 ohm maximum resistance constraint",
+  "selection": "Lowest training SSE among the declared deterministic starts; no regression result used for selection",
+  "regression_conditions": [
+    "original non-fit partitions and full-curve summaries",
+    "output 6 V at 25 C",
+    "output 5.5 V at 25 C",
+    "output 5 V and 6 V at 150 C"
+  ],
+  "disclosure": "The 5 V curve becomes calibration data for revision 3 only. Original CSV roles remain unchanged. All previously inspected evaluation curves are regression evidence, not blind or independent hardware validation.",
+  "unchanged_components": [
+    "diode parameters",
+    "capacitance parameters",
+    "external thermal ladder",
+    "RS",
+    "RG",
+    "TT",
+    "KSUBTHRES",
+    "native VDMOS model form"
+  ],
+  "promotion": "Never overwrite the active model. Require unchanged-target SPICE accuracy and affected feature regressions before integration.",
+  "input_sha256": {
+    "reference/irfp240_acceptance.json": "f94d064a6ffce946d0cace055722c45fa3c355c5f81a161ea4080c635e308f40",
+    "results/irfp240_calibration/fit_parameters.json": "f69aece7e03942a2fe97d7afb3e07d68f1bd27b252adae8da90bd3f43c6643a3",
+    "reference/irfp240_curves/transfer_25.csv": "9e9aca5e7656e84d8c8a33efe218900edc10418acfd88d9705733202f3d88fc2",
+    "reference/irfp240_curves/transfer_150.csv": "20ba288d33dc0b9f119a9e0c4ac66f2875777bef34045ec1afac65a07edf0922",
+    "reference/irfp240_curves/output_7V.csv": "9c7084239fc18b7400f7fd693aebee040737a62afbf3d5d25cff586ed548b122",
+    "reference/irfp240_curves/rds_normalized.csv": "4b481a4f36afefd807b784d8b804e5e4cee0ec656a1eafd5f582480050803ee0",
+    "reference/irfp240_curves/output_5V.csv": "30f8f5cfdaeedb7d64cbc47a628481150374d9c37b03dd452e76f131504a409b"
+  }
+}

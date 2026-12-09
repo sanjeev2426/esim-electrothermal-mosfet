@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "automatic_writer_checks": 25,
+  "automatic_button_checks": 23,
+  "benchmark_checks": 284,
+  "benchmark_native_simulations": 45,
+  "worst_peak_error_C": 0.1485748501614026,
+  "worst_waveform_error_C": 0.2027921757014326,
+  "observed_online_ratio": 115.36786313040912,
+  "fresh_offline_s": 102.00985639999999,
+  "full_project_qualified": false,
+  "sources": {
+    "results\\irfp240_revision3\\peak_benchmark_aligned\\summary.json": "85773c7c33ce02840a38d00f33076747b94de9acb34c6e0aee841b6a1a7d8deb",
+    "results\\irfp240_revision3\\peak_benchmark_aligned\\verification.json": "f1152f0c44fedc8ae64969b5d2583ec5b80a3d61f23749cf32fbe55e82cef191",
+    "results\\irfp240_revision3\\peak_benchmark_aligned\\completion_verification.json": "9e1104f4b7d250e7b506767be633405465af5d655ce200e4107518070d7d3e2c",
+    "results\\irfp240_revision3\\automatic_controls\\writer_result.json": "2c99b38ea0ae54804fca5b38aaef0820ce7880479d9e722b3915206278e14558",
+    "results\\irfp240_revision3\\automatic_controls\\button_attempt003\\button_result.json": "921073fde9b3925b59c70f3afc4d0cb6b67df11ceb5d6e060b2168e5b3a28ef5"
+  },
+  "artifacts": {
+    "r3_runtime_comparison.png": "50a434ab1a1378237cb77ec4024b25ae51b43af90d7eac162a6193178b536012",
+    "r3_temperature_comparison.png": "ca4e4f18afa4a0a8e7bec1fd6a76b55db0aa16be89bea1ed4ee721feb2b05ae1",
+    "REPORT.md": "4cbc7cc92a60d2988e6e319ac8dcf924918ebf6dc49f483ec8edf406771188a6"
+  }
+}

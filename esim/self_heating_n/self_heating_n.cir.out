@@ -1,0 +1,32 @@
+self_heating_n
+cc tc 0 .2
+rc tc ambient 2
+rl supply drain 2
+va ambient 0 25
+vg gate 0 PULSE(0 10 20m 1u 1u 400m 2)
+vs supply 0 12
+xm drain gate 0 tj tc et_demo_n
+* Synthetic ngspice 47 verification device; not datasheet calibrated.
+* Pins D G S TJ TC. Thermal node voltage is absolute temperature in degC.
+.subckt et_demo_n d g s tj tc
+Mcore d g s tj tc DEMO_N thermal
+.model DEMO_N VDMOS Nchan VTO=3 KP=3 RD=.07 RS=.01 RG=2
++ TCVTH=-.006 MU=-1.5 TNOM=25 TRD1=.006 TRS1=.004
++ CGDMAX=1n CGDMIN=100p A=.3 CGS=1n CJO=500p
++ IS=1n N=1.2 RB=.02 BV=200 IBV=250u TT=200n
++ RTHJC=1 CTHJ=.02 RTHCA=1e12
+.ends et_demo_n
+
+.temp 25
+
+.control
+set numdgt=12
+set wr_singlescale
+set wr_vecnames
+tran 100u 2 0 100u
+print allv > plot_data_v.txt
+print alli > plot_data_i.txt
+wrdata temperatures.txt v(tj) v(tc)
+write simulation.raw all
+.endc
+.end

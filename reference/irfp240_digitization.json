@@ -1,0 +1,30 @@
+{
+  "source": "irfp240_vishay.pdf",
+  "source_url": "https://www.vishay.com/docs/91210/irfp240.pdf",
+  "sha256": "019797caf3d992f27d8c533999ba781494cc0a21d3f7fd08200c9a1fb8e0212d",
+  "revision": "Document 91210, Rev C, 24 January 2021",
+  "method": "Manually selected centerline pixels in original embedded raster images. Coordinates are not measurements of a physical sample.",
+  "pixel_uncertainty": 3,
+  "split_rule": "For each fitted curve, indices congruent to 1 modulo 3 are reserved holdouts. The 5 V and 6 V output curves and the gate-charge curve are entirely independent validation curves. The 7 V output curve supplies on-state resistance information during fitting. Freeze before fitting; do not optimize against holdouts.",
+  "notes": [
+    "Figure 11 is absolute maximum effective ZthJC in K/W, not a normalized curve: the plateau is approximately 0.83, and its stated peak-temperature equation is P times ZthJC plus Tc.",
+    "Transfer and output curves use 20 microsecond pulses; initial calibration treats them as isothermal references. This approximation and possible pulse self-heating are limitations.",
+    "Typical plots and tabulated limits must not be treated as the same type of target. No claim of hardware validation or production spread is made.",
+    "75 and 125 degree Celsius transfer/diode predictions are interpolation checks; corresponding independent curves are not supplied by the datasheet."
+  ],
+  "curves": [
+    {"id":"transfer_25","figure":3,"page":3,"image":"Im4","quantity":"transfer","temperature_C":25,"vds_V":50,"x_axis":[61,4,378,10,"linear"],"y_axis":[228,1,121,10,"log"],"pixels":[[87,245],[100,207],[113,181],[140,142],[166,115],[193,95],[219,81],[246,69],[272,59],[299,50],[325,44],[351,38],[377,34]]},
+    {"id":"transfer_150","figure":3,"page":3,"image":"Im4","quantity":"transfer","temperature_C":150,"vds_V":50,"x_axis":[61,4,378,10,"linear"],"y_axis":[228,1,121,10,"log"],"pixels":[[74,201],[87,181],[100,164],[113,151],[140,128],[166,111],[193,97],[219,87],[246,77],[272,69],[299,61],[325,55],[351,49],[377,43]]},
+    {"id":"rds_normalized","figure":4,"page":3,"image":"Im5","quantity":"rds_normalized","id_A":18,"vgs_V":10,"x_axis":[83,-60,398,160,"linear"],"y_axis":[352,0,139,2,"linear"],"pixels":[[97,292],[126,282],[154,270],[183,257],[204,245],[226,233],[255,217],[284,199],[312,178],[341,157],[370,135],[384,123]]},
+    {"id":"ciss","figure":5,"page":3,"image":"Im6","quantity":"capacitance","temperature_C":25,"vgs_V":0,"frequency_Hz":1000000,"x_axis":[85,1,276,10,"log"],"y_axis":[360,0,31,3000,"linear"],"pixels":[[99,97],[120,115],[155,136],[181,151],[201,165],[251,182],[291,197],[321,206],[348,213],[382,220],[407,223]]},
+    {"id":"coss","figure":5,"page":3,"image":"Im6","quantity":"capacitance","temperature_C":25,"vgs_V":0,"frequency_Hz":1000000,"x_axis":[85,1,276,10,"log"],"y_axis":[360,0,31,3000,"linear"],"pixels":[[99,119],[120,143],[155,179],[181,203],[201,220],[251,256],[291,281],[321,298],[348,312],[382,327],[407,333]]},
+    {"id":"crss","figure":5,"page":3,"image":"Im6","quantity":"capacitance","temperature_C":25,"vgs_V":0,"frequency_Hz":1000000,"x_axis":[85,1,276,10,"log"],"y_axis":[360,0,31,3000,"linear"],"pixels":[[99,230],[120,246],[155,268],[181,283],[201,294],[251,314],[291,328],[321,336],[348,344],[382,352],[407,354]]},
+    {"id":"diode_25","figure":7,"page":4,"image":"Im8","quantity":"diode","temperature_C":25,"vgs_V":0,"x_axis":[85,0.5,411,1.5,"linear"],"y_axis":[318,1,170,10,"log"],"pixels":[[161,287],[180,232],[199,190],[222,158],[246,133],[270,114],[293,99],[318,86],[343,75],[370,65],[396,58]]},
+    {"id":"diode_150","figure":7,"page":4,"image":"Im8","quantity":"diode","temperature_C":150,"vgs_V":0,"x_axis":[85,0.5,411,1.5,"linear"],"y_axis":[318,1,170,10,"log"],"pixels":[[98,278],[119,226],[137,195],[159,173],[182,152],[203,138],[228,124],[252,113],[277,101],[305,92],[333,82],[360,74],[386,69]]},
+    {"id":"zth_single_pulse","figure":11,"page":4,"image":"Im11","quantity":"thermal_impedance","statistic":"maximum effective junction-to-case impedance, K/W","x_axis":[95,0.00001,631,10,"log"],"y_axis":[393,0.01,33,1,"log"],"pixels":[[97,382],[122,352],[147,324],[170,296],[195,271],[221,243],[247,215],[273,187],[298,161],[324,136],[350,113],[375,93],[401,76],[426,64],[452,53],[479,49],[506,48],[559,47],[603,47]]},
+    {"id":"output_5V","figure":1,"page":3,"image":"Im2","quantity":"output","temperature_C":25,"vgs_V":5,"role":"validation","x_axis":[62,0.1,297,10,"log"],"y_axis":[266,1,144,10,"log"],"pixels":[[98,270],[132,242],[163,226],[191,222],[227,221],[272,219],[314,219],[363,217]]},
+    {"id":"output_6V","figure":1,"page":3,"image":"Im2","quantity":"output","temperature_C":25,"vgs_V":6,"role":"validation","x_axis":[62,0.1,297,10,"log"],"y_axis":[266,1,144,10,"log"],"pixels":[[98,252],[132,222],[163,186],[191,159],[227,142],[272,139],[314,139],[363,138]]},
+    {"id":"output_7V","figure":1,"page":3,"image":"Im2","quantity":"output","temperature_C":25,"vgs_V":7,"x_axis":[62,0.1,297,10,"log"],"y_axis":[266,1,144,10,"log"],"pixels":[[191,147],[227,117],[254,101],[281,99],[314,98],[363,97]]},
+    {"id":"gate_charge_160V","figure":6,"page":3,"image":"Im7","quantity":"gate_charge","temperature_C":25,"id_A":18,"vds_V":160,"role":"validation","x_axis":[72,0,396,75,"linear"],"y_axis":[362,0,35,20,"linear"],"pixels":[[82,333],[92,303],[102,274],[113,255],[149,255],[184,255],[216,255],[233,239],[250,222],[269,204],[288,186],[308,165],[328,145],[349,124]]}
+  ]
+}

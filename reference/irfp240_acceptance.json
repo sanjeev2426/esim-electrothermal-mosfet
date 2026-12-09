@@ -1,0 +1,12 @@
+{
+  "defined_before_fitting": true,
+  "purpose": "Engineering fit-quality targets for this raster datasheet; not manufacturer tolerances",
+  "dc_current": {"rms_relative":0.15,"maximum_relative":0.30,"normalization_floor_A":1.0},
+  "rds_normalized": {"rms_relative":0.05,"maximum_relative":0.10},
+  "capacitance": {"rms_relative":0.20,"maximum_relative":0.35,"normalization_floor_pF":100},
+  "diode_voltage": {"rms_absolute_V":0.04,"maximum_absolute_V":0.08},
+  "thermal_impedance": {"rms_relative":0.05,"maximum_relative":0.10},
+  "gate_charge": {"qg_at_10V_relative":0.20,"timestep_relative":0.02},
+  "thermal_wrapper": {"fixed_temperature_current_relative":0.0001,"dc_temperature_C":0.01,"transient_energy_relative":0.005},
+  "handling_failure": "Publish measured discrepancy and retain candidate/limited status. Do not change target data, split or acceptance thresholds to obtain a pass."
+}

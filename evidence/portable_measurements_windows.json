@@ -1,0 +1,420 @@
+{
+  "status": "completed",
+  "passed": true,
+  "checks": [
+    {
+      "name": "output_5V/sweep_endpoint_V",
+      "value": 0.0,
+      "limit": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "output_5V/RMS_fraction",
+      "value": 0.06029691107495236,
+      "limit": 0.15,
+      "passed": true
+    },
+    {
+      "name": "output_5V/maximum_fraction",
+      "value": 0.08772564759107038,
+      "limit": 0.3,
+      "passed": true
+    },
+    {
+      "name": "output_6V/sweep_endpoint_V",
+      "value": 0.0,
+      "limit": 1e-08,
+      "passed": true
+    },
+    {
+      "name": "output_6V/RMS_fraction",
+      "value": 0.06636644297991198,
+      "limit": 0.15,
+      "passed": true
+    },
+    {
+      "name": "output_6V/maximum_fraction",
+      "value": 0.14107857218158582,
+      "limit": 0.3,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/complete_trace_s",
+      "value": 6.776263578034403e-21,
+      "limit": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/load_target",
+      "value": 0.021457072681350775,
+      "limit": 0.1,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/paired_current",
+      "value": 0.0013615784435981881,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/switch_kcl_A",
+      "value": 1.000444171950221e-11,
+      "limit": 1e-05,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/source_kcl_A",
+      "value": 9.906742093335197e-12,
+      "limit": 1e-05,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/network_energy",
+      "value": 4.4601590677363936e-05,
+      "limit": 0.005,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/diode_settled",
+      "value": 5.050439615549155e-05,
+      "limit": 0.01,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/vds_guard",
+      "value": 125.991548608,
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/gate_guard",
+      "value": 11.29441613796,
+      "limit": 20,
+      "passed": true
+    },
+    {
+      "name": "dpt_1ns/positive_nominal_switching_energy",
+      "value": 4.644603641026585e-05,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/complete_trace_s",
+      "value": 6.776263578034403e-21,
+      "limit": 1e-10,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/load_target",
+      "value": 0.0214541989465038,
+      "limit": 0.1,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/paired_current",
+      "value": 0.0013621308530810117,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/switch_kcl_A",
+      "value": 1.0397793737126904e-11,
+      "limit": 1e-05,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/source_kcl_A",
+      "value": 9.912071163853398e-12,
+      "limit": 1e-05,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/network_energy",
+      "value": 5.182873027799984e-06,
+      "limit": 0.005,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/diode_settled",
+      "value": 5.5658177796225775e-05,
+      "limit": 0.01,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/vds_guard",
+      "value": 125.8974673371,
+      "limit": 180,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/gate_guard",
+      "value": 11.34384188113,
+      "limit": 20,
+      "passed": true
+    },
+    {
+      "name": "dpt_0p5ns/positive_nominal_switching_energy",
+      "value": 4.639918967764802e-05,
+      "limit": 0,
+      "passed": true
+    },
+    {
+      "name": "dpt/refinement/Eon_J",
+      "value": 0.0002926325675226474,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "dpt/refinement/Eoff_J",
+      "value": 0.0010096454904340347,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "dpt/refinement/peak_vds_V",
+      "value": 0.0006014115729286816,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "dpt/refinement/peak_reverse_A",
+      "value": 0.0004582465648669167,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "dpt/refinement/reverse_terminal_charge_C",
+      "value": 0.001427674615125395,
+      "limit": 0.02,
+      "passed": true
+    },
+    {
+      "name": "recovery/complete_trace_s",
+      "value": 0.0,
+      "limit": 1e-10,
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "name": "output_5V",
+      "simulation": {
+        "name": "output_5V",
+        "seconds": 0.152037100000598,
+        "deck_sha256": "87e725b9ebfcd616695157121f03311f96c52090d4b13f796960e8cfaf976615",
+        "data_file": "runs\\smoke001\\raw\\output_5V\\data.txt",
+        "log_file": "runs\\smoke001\\raw\\output_5V\\ngspice.log"
+      },
+      "role": "calibration verification"
+    },
+    {
+      "name": "output_6V",
+      "simulation": {
+        "name": "output_6V",
+        "seconds": 0.13814709999860497,
+        "deck_sha256": "1f37e0e80184c8ed60c119689030c7679de6f79d525020ca4f2e2946d9e667c5",
+        "data_file": "runs\\smoke001\\raw\\output_6V\\data.txt",
+        "log_file": "runs\\smoke001\\raw\\output_6V\\ngspice.log"
+      },
+      "role": "regression"
+    },
+    {
+      "name": "dpt_1ns",
+      "settings": {
+        "bus": 100.0,
+        "target_current": 18.0,
+        "rg": 9.1,
+        "temp": 25.0,
+        "load_L": 0.0001,
+        "load_R": 0.05,
+        "bus_L": 2e-08,
+        "bus_R": 0.02,
+        "drain_L": 5e-09,
+        "source_L": 1.3e-08,
+        "gate_L": 1e-08,
+        "source_R": 0.005,
+        "dc_C": 0.0001,
+        "dc_ESR": 0.02,
+        "feed_R": 1.0,
+        "tt": 2.5e-07,
+        "vp": 0.1,
+        "gate_V": 10.0,
+        "edge": 1e-08,
+        "deadtime": 2e-06,
+        "second_width": 1.5e-06,
+        "step": 1e-09,
+        "method": "gear",
+        "tight": false
+      },
+      "simulation": {
+        "name": "dpt_1ns",
+        "seconds": 0.9446853999979794,
+        "deck_sha256": "c5ea380fbbdf38103e8bd37578f5f67781efdfaf037db8c4f705a8d65fad7098",
+        "data_file": "runs\\smoke001\\raw\\dpt_1ns\\data.txt",
+        "log_file": "runs\\smoke001\\raw\\dpt_1ns\\ngspice.log"
+      },
+      "metrics": {
+        "actual_turn_on_current_A": 17.58979015852818,
+        "actual_turn_off_current_A": 17.613772691735686,
+        "command_turn_off_current_A": 17.529764726911097,
+        "Eon_J": 0.0004632833106257049,
+        "Eoff_J": 4.644603641026585e-05,
+        "gate_on_energy_J": 1.478891523317289e-07,
+        "gate_off_energy_J": -8.059365179555263e-08,
+        "windows_s": {
+          "on": [
+            2.0539177280240697e-05,
+            2.074383485205205e-05
+          ],
+          "off": [
+            1.8548969533778703e-05,
+            1.8604665140760825e-05
+          ]
+        },
+        "bus_at_turn_on_V": 98.56944808608289,
+        "energy_endpoints_0.05": {
+          "Eon_J": 0.0004640156636003338,
+          "Eoff_J": 4.816337365936749e-05
+        },
+        "energy_endpoints_0.2": {
+          "Eon_J": 0.0004615999542986292,
+          "Eoff_J": 4.310513006185003e-05
+        },
+        "peak_reverse_A": 25.16646772059,
+        "reverse_terminal_charge_C": 2.562485259875062e-06,
+        "peak_drain_current_A": 42.7597204441,
+        "peak_vds_V": 125.6845940098,
+        "peak_vds_full_sequence_V": 125.991548608,
+        "peak_package_voltage_V": 117.3348448382,
+        "vgs_min_V": -0.3361885777731,
+        "vgs_max_V": 11.29441613796,
+        "residual_diode_current_A": -5.050439615549155e-05,
+        "switch_kcl_A": 1.000444171950221e-11,
+        "source_kcl_A": 9.906742093335197e-12,
+        "network_energy": {
+          "source_J": 0.0021221622207076426,
+          "resistors_J": 0.00032139756230676963,
+          "mos_terminal_J": 0.0009285123584331969,
+          "external_storage_change_J": 0.0008721576481569571,
+          "residual_J": 9.465181071896794e-08,
+          "relative_residual": 4.4601590677363936e-05
+        }
+      }
+    },
+    {
+      "name": "dpt_0p5ns",
+      "settings": {
+        "bus": 100.0,
+        "target_current": 18.0,
+        "rg": 9.1,
+        "temp": 25.0,
+        "load_L": 0.0001,
+        "load_R": 0.05,
+        "bus_L": 2e-08,
+        "bus_R": 0.02,
+        "drain_L": 5e-09,
+        "source_L": 1.3e-08,
+        "gate_L": 1e-08,
+        "source_R": 0.005,
+        "dc_C": 0.0001,
+        "dc_ESR": 0.02,
+        "feed_R": 1.0,
+        "tt": 2.5e-07,
+        "vp": 0.1,
+        "gate_V": 10.0,
+        "edge": 1e-08,
+        "deadtime": 2e-06,
+        "second_width": 1.5e-06,
+        "step": 5e-10,
+        "method": "gear",
+        "tight": false
+      },
+      "simulation": {
+        "name": "dpt_0p5ns",
+        "seconds": 1.840739699997357,
+        "deck_sha256": "2316ed9b2d8a7ddef110951b9c0c03c0cd8e8065ac65791d1334d9f9a33d2adf",
+        "data_file": "runs\\smoke001\\raw\\dpt_0p5ns\\data.txt",
+        "log_file": "runs\\smoke001\\raw\\dpt_0p5ns\\ngspice.log"
+      },
+      "metrics": {
+        "actual_turn_on_current_A": 17.58983208528111,
+        "actual_turn_off_current_A": 17.61382441896293,
+        "command_turn_off_current_A": 17.5298106144,
+        "Eon_J": 0.0004631477785021394,
+        "Eoff_J": 4.639918967764802e-05,
+        "gate_on_energy_J": 1.470483845030354e-07,
+        "gate_off_energy_J": -8.036118076517001e-08,
+        "windows_s": {
+          "on": [
+            2.0539110227214472e-05,
+            2.0743621676750404e-05
+          ],
+          "off": [
+            1.8548978409397032e-05,
+            1.860462580713842e-05
+          ]
+        },
+        "bus_at_turn_on_V": 98.56944790964708,
+        "energy_endpoints_0.05": {
+          "Eon_J": 0.00046386612778819247,
+          "Eoff_J": 4.8114039413866756e-05
+        },
+        "energy_endpoints_0.2": {
+          "Eon_J": 0.00046146016577991553,
+          "Eoff_J": 4.305843762952304e-05
+        },
+        "peak_reverse_A": 25.1780054551,
+        "reverse_terminal_charge_C": 2.5661488854975193e-06,
+        "peak_drain_current_A": 42.77132374843,
+        "peak_vds_V": 125.6090512727,
+        "peak_vds_full_sequence_V": 125.8974673371,
+        "peak_package_voltage_V": 117.3110890334,
+        "vgs_min_V": -0.3686934022809,
+        "vgs_max_V": 11.34384188113,
+        "residual_diode_current_A": -5.5658177796225775e-05,
+        "switch_kcl_A": 1.0397793737126904e-11,
+        "source_kcl_A": 9.912071163853398e-12,
+        "network_energy": {
+          "source_J": 0.0021221628416316146,
+          "resistors_J": 0.0003214145759721592,
+          "mos_terminal_J": 0.0009283723299225023,
+          "external_storage_change_J": 0.0008723649368364006,
+          "residual_J": 1.0998900552491864e-08,
+          "relative_residual": 5.182873027799984e-06
+        }
+      }
+    },
+    {
+      "name": "recovery",
+      "simulation": {
+        "name": "recovery",
+        "seconds": 0.19587950000277488,
+        "deck_sha256": "0156b83e90008b49049cbee38bfc3781fad9f97d6af9cd31002cdda69030557c",
+        "data_file": "runs\\smoke001\\raw\\recovery\\data.txt",
+        "log_file": "runs\\smoke001\\raw\\recovery\\ngspice.log"
+      },
+      "metrics": {
+        "zero_crossing_s": 2.1799998759758882e-06,
+        "peak_time_s": 2.360458363144e-06,
+        "peak_reverse_A": 18.05515941023,
+        "trr_25_s": 2.0251764655049182e-07,
+        "trr_10_s": 2.254165757495531e-07,
+        "trr_extrapolated_75_25_s": 2.1354306504186333e-07,
+        "qrr_25_C": 1.7882089223937416e-06,
+        "qrr_10_C": 1.8558883627262592e-06,
+        "qrr_full_window_C": 1.9011154034915256e-06,
+        "measured_slew_A_per_s": 100000000.13910389,
+        "forward_A": 17.99998762273,
+        "final_reverse_V": 101.2000208319,
+        "final_current_A": -5.866240826435e-10,
+        "tail_2pct_s": 2.4456481507722513e-06
+      },
+      "TT_s": 2.5e-07,
+      "VP": 0.1
+    }
+  ],
+  "model_parameters_sha256": "0ed28b00a358da28dd890aaafd60cd3bb997ef8027512e82fe570ac857f26109",
+  "simulator_sha256": "22d5cae2bd32b2e39157a8d27bf457122f68285b72a9ebefdf41551b628233ab",
+  "ngspice": "47",
+  "scope": "New portable measurements; full historical qualification remains separate. 5 V is calibration data; switching/recovery assumptions are not hardware calibration."
+}

@@ -1,0 +1,21 @@
+* Synthetic verification devices. NOT a calibrated or manufacturer model.
+* Requires ngspice 47; validate_device.py checks the executable and conventions.
+* External thermal pins: absolute degrees Celsius (1 V = 1 degC).
+* RTHJC=1 K/W, CTHJ=.02 J/K are deliberately chosen test values.
+* RTHCA=1e12 effectively disables the internal case-to-ambient shortcut.
+.model DEMO_N VDMOS Nchan VTO=3 KP=3 RD=.07 RS=.01 RG=2
++ TCVTH=-.006 MU=-1.5 TNOM=25 TRD1=.006 TRS1=.004
++ CGDMAX=1n CGDMIN=100p A=.3 CGS=1n CJO=500p
++ IS=1n N=1.2 RB=.02 BV=200 IBV=250u TT=200n
++ RTHJC=1 CTHJ=.02 RTHCA=1e12
+.model DEMO_P VDMOS Pchan VTO=-3 KP=3 RD=.07 RS=.01 RG=2
++ TCVTH=.006 MU=-1.5 TNOM=25 TRD1=.006 TRS1=.004
++ CGDMAX=1n CGDMIN=100p A=.3 CGS=1n CJO=500p
++ IS=1n N=1.2 RB=.02 BV=200 IBV=250u TT=200n
++ RTHJC=1 CTHJ=.02 RTHCA=1e12
+.subckt ET_DEMO_N d g s tj tc
+Mcore d g s tj tc DEMO_N thermal
+.ends ET_DEMO_N
+.subckt ET_DEMO_P d g s tj tc
+Mcore d g s tj tc DEMO_P thermal
+.ends ET_DEMO_P

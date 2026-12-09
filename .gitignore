@@ -1,0 +1,5 @@
+runs/
+vendor/
+__pycache__/
+*.raw
+plot_data_*.txt
